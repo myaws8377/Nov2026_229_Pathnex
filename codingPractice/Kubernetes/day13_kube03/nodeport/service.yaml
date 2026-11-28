@@ -9,7 +9,7 @@ spec:
   type: NodePort
 
   selector:
-    app: hotcup-express-np-svc
+    app: hotcup-express-deploy
 
   ports:
     - protocol: TCP
