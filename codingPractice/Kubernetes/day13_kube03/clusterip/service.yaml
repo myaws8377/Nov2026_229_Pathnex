@@ -8,7 +8,7 @@ spec:
   type: ClusterIP
 
   selector:
-    app: hotcup-express-svc
+    app: hotcup-express-deploy
 
   ports:
     - protocol: TCP
